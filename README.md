@@ -64,9 +64,46 @@ Real light-mode screenshots of an empty workspace. No personal account details, 
 
 [Explore the repository](https://github.com/Nihal786007/Apex) · [Read the first engineering log](https://github.com/Nihal786007/Apex/blob/main/progress/Session_01_ESP32_First_Blink/Session_01_Notes.md)
 
+### [Tokenify](https://github.com/Nihal786007/Tokenify-Showcase)
+
+*A smartphone-first clinic queue management system inspired by real waiting-room problems in Mysuru, India.*
+
+**Problem:** Patients in crowded clinics can struggle to know whose turn is next, while paper tokens and manual coordination create extra work.
+
+**What I've built:** QR-based patient registration, session-based token queues, a doctor dashboard, clinic-specific authorization, and patient progress tracking in English, Kannada and Hindi.
+
+**Engineering depth:**
+
+- PostgreSQL transactions, clinic-scoped locking and unique constraints to prevent duplicate token numbers under concurrency.
+- Supabase Auth, restricted RPC permissions and Row Level Security for multi-clinic isolation.
+- Doctor Realtime event hints with polling fallback, patient visible-tab polling, and offline mutation safeguards.
+- Browser-based token recovery, consultation session history, and shared local-to-cloud migration design.
+- Local regression evidence: 38/38 functional tests and 100 concurrent registrations without duplicate token numbers.
+- Hosted synthetic tests reported by the developer: 85 successful registrations after one retry, zero observed duplicate token numbers, and bidirectional clinic isolation checks. Hosted results were not independently rerun during the portfolio update.
+
+**Status:** CP9 · v0.9.0 Release Candidate · Active development, pre-pilot. Final hosted verification is in progress; a controlled Mysuru clinic pilot is planned, not completed.
+
+**Tech:** React · TypeScript · Vite · Node.js · Express · PostgreSQL · Supabase
+
+[Explore the documentation-only showcase](https://github.com/Nihal786007/Tokenify-Showcase) · [Architecture](https://github.com/Nihal786007/Tokenify-Showcase/blob/main/ARCHITECTURE.md) · [Testing evidence](https://github.com/Nihal786007/Tokenify-Showcase/blob/main/TEST_REPORT.md)
+
+<details>
+<summary>See Tokenify — doctor dashboard and multilingual patient portals</summary>
+
+![Tokenify doctor dashboard](https://raw.githubusercontent.com/Nihal786007/Tokenify-Showcase/main/assets/doctor-desktop.png)
+
+| English | Kannada | Hindi |
+|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/Nihal786007/Tokenify-Showcase/main/assets/patient-mobile.png" width="220" alt="English patient portal"> | <img src="https://raw.githubusercontent.com/Nihal786007/Tokenify-Showcase/main/assets/patient-kn.png" width="220" alt="Kannada patient portal"> | <img src="https://raw.githubusercontent.com/Nihal786007/Tokenify-Showcase/main/assets/patient-hi.png" width="220" alt="Hindi patient portal"> |
+
+Sanitized local CP9 screenshots using synthetic data, not real clinical records. Tokenify's application source remains proprietary; this repository links only to its public engineering showcase.
+
+</details>
+
 ## Current focus
 
 - Developing LifeOS while preserving its data, evidence, and approval boundaries.
+- Bringing Tokenify through final cloud verification before a controlled clinic pilot.
 - Building APEX through small, documented hardware and firmware experiments.
 - Strengthening foundations in robotics, AI, embedded programming, and control.
 - Preparing for undergraduate study in Robotics / AI.
@@ -83,8 +120,8 @@ These are areas I'm working toward, not claims of mastery.
 
 | Area | Tools and experience |
 | --- | --- |
-| Application engineering | TypeScript, React, Vite, Tailwind CSS |
-| Data and integration | Supabase, PowerSync, REST APIs, OAuth |
+| Application engineering | TypeScript, React, Vite, Tailwind CSS, Node.js, Express |
+| Data and integration | PostgreSQL, Supabase, PowerSync, REST APIs, OAuth |
 | Embedded development | C/C++, ESP32, Arduino IDE, electronics and hardware troubleshooting |
 | Development practice | Git/GitHub, deterministic tests, typed boundaries, iterative debugging |
 
@@ -103,6 +140,8 @@ I'm also strengthening Python alongside robotics and AI fundamentals.
 [LifeOS — software, intelligence, and systems](https://github.com/Nihal786007/LifeOS)
 
 [APEX — embedded development and robotics](https://github.com/Nihal786007/Apex)
+
+[Tokenify — clinic queue engineering and cloud security](https://github.com/Nihal786007/Tokenify-Showcase)
 
 ## Connect
 
