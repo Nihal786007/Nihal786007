@@ -2,7 +2,7 @@
 
 **Aspiring Robotics + AI Engineer**
 
-Building intelligent systems that connect software reasoning with real-world action.
+Building robotics and software for problems I've seen firsthand: a gym renewal that took 15 days, a clinic queue where people couldn't tell whose turn was next, and a rover that taught me what changes when code meets hardware.
 
 Robotics · Artificial Intelligence · Embedded Systems · Intelligent Agents
 
@@ -11,6 +11,15 @@ Robotics · Artificial Intelligence · Embedded Systems · Intelligent Agents
 I'm preparing for undergraduate study in robotics and AI, learning by building systems that have to work beyond a tutorial. My projects connect two interests: human-centered software that helps people act intentionally, and embedded hardware that senses and moves in the physical world.
 
 My long-term direction is intelligent robotic systems—with reliable control, understandable reasoning, and clear boundaries around what automation is allowed to do.
+
+## Start here
+
+| Project | What I built | What you can review |
+| --- | --- | --- |
+| **APEX** | An ESP32 rover that I assembled, wired and drove manually. | [Engineering demo](https://github.com/Nihal786007/Apex/releases/tag/v5.0.0-rc1) · [Software test report](https://github.com/Nihal786007/Apex/blob/main/docs/BUILD_REPORT.md) |
+| **LifeOS** | A personal operating system connecting goals, tasks, habits and focus sessions. | [Interactive sample-data demo](https://lifeos-real-demo.pages.dev/) · [Repository](https://github.com/Nihal786007/LifeOS) |
+| **GymOS** | A Windows app for memberships, partial payments, balances and owner-sent reminders. | [Case study](https://github.com/Nihal786007/GymOS-Showcase) · [MIT source](https://github.com/Nihal786007/GymOS-Showcase/tree/main/source) |
+| **Tokenify** | A QR-based walk-in queue for clinics that shows patients whose turn is next. | [Case study](https://github.com/Nihal786007/Tokenify-Showcase) · [Testing evidence](https://github.com/Nihal786007/Tokenify-Showcase/blob/main/TEST_REPORT.md) |
 
 ## Flagship projects
 
@@ -31,7 +40,7 @@ My long-term direction is intelligent robotic systems—with reliable control, u
 - Google Calendar reads and exact-payload-approved event creation, separate from LifeOS Tasks.
 - Deterministic regression tests, separate Node/browser typechecking, and Light / Dark / System appearance.
 
-**Status:** Working web application under active development. Hosted AI adapters are being evaluated; no production provider has been selected.
+**Status:** The public V2.6 demo is interactive and uses fictional, in-memory data. Try planning, tasks, habits and focus without signing in. It does not demonstrate live account sync, Calendar or hosted AI.
 
 **Tech:** TypeScript · React · Vite · Tailwind CSS · Supabase · PowerSync · OAuth
 
@@ -54,15 +63,25 @@ Real light-mode screenshots of an empty workspace. No personal account details, 
 
 **Problem:** Understanding robotics requires integrating firmware, electronics, power, and physical behavior—not just running code.
 
-**What I'm building:** An ESP32-based platform through iterative wiring, firmware, and hardware tests. Documented progress includes ESP32 bring-up, the first blink test, serial-driver troubleshooting, and motor-driver/movement testing.
+**What I've built:** Assembled a four-wheel ESP32 rover and brought up its motor control, sensors and OLED in stages. After a motor driver overheated, I switched drivers and tested the drivetrain before adding more complexity.
 
-**Hardware direction:** ESP32 DevKit, TB6612FNG, four TT motors, HC-SR04, IR sensors, MG90S servo, OLED, and custom power distribution using an LM2596. This describes the build direction, not a claim that every subsystem is integrated.
+**Evidence:** [0:46–0:56 in the engineering demo](https://github.com/Nihal786007/Apex/releases/tag/v5.0.0-rc1) shows earlier physical manual driving. V5 passed software checks and an ESP32 build. Physical line-following and obstacle avoidance are not yet verified.
 
-**Status:** Early hardware/embedded development. Autonomous navigation, vision, and AI control remain future work.
+**Tech:** ESP32 · C/C++ · Arduino · Motor control · Electronics
 
-**Tech:** ESP32 · C/C++ · Arduino IDE · Electronics · Git
+### [GymOS](https://github.com/Nihal786007/GymOS-Showcase)
 
-[Explore the repository](https://github.com/Nihal786007/Apex) · [Read the first engineering log](https://github.com/Nihal786007/Apex/blob/main/progress/Session_01_ESP32_First_Blink/Session_01_Notes.md)
+*Offline-first membership and payment tracking for independent gyms.*
+
+**Why I built it:** After my membership came due, the gym owner and I kept missing each other. It took 15 days to connect. I wanted an easier way to see who owed what and follow up.
+
+**What it does:** An owner can record a partial payment, see the remaining balance, and open a prefilled WhatsApp reminder to review and send manually. The app also tracks membership plans and attendance and stores core records locally.
+
+**Evidence:** GymOS 0.1.20 source is downloadable under MIT. The source passed 142 automated tests and a production build. Windows runtime checks used fictional data. The built installer is unsigned; installation on a separate protected Windows PC was not verified, and the EXE is not distributed publicly.
+
+**Tech:** Electron · React · TypeScript · Node.js · SQLite
+
+[Source and build instructions](https://github.com/Nihal786007/GymOS-Showcase/tree/main/source) · [MIT license](https://github.com/Nihal786007/GymOS-Showcase/blob/main/source/LICENSE)
 
 ### [Tokenify](https://github.com/Nihal786007/Tokenify-Showcase)
 
@@ -104,7 +123,8 @@ Sanitized local CP9 screenshots using synthetic data, not real clinical records.
 
 - Developing LifeOS while preserving its data, evidence, and approval boundaries.
 - Bringing Tokenify through final cloud verification before a controlled clinic pilot.
-- Building APEX through small, documented hardware and firmware experiments.
+- Testing APEX in stages and documenting what the physical rover can do.
+- Preparing GymOS for distribution while keeping the unsigned installer separate from the open-source release.
 - Strengthening foundations in robotics, AI, embedded programming, and control.
 - Preparing for undergraduate study in Robotics / AI.
 
@@ -121,7 +141,7 @@ These are areas I'm working toward, not claims of mastery.
 | Area | Tools and experience |
 | --- | --- |
 | Application engineering | TypeScript, React, Vite, Tailwind CSS, Node.js, Express |
-| Data and integration | PostgreSQL, Supabase, PowerSync, REST APIs, OAuth |
+| Data and integration | PostgreSQL, SQLite, Supabase, PowerSync, REST APIs, OAuth |
 | Embedded development | C/C++, ESP32, Arduino IDE, electronics and hardware troubleshooting |
 | Development practice | Git/GitHub, deterministic tests, typed boundaries, iterative debugging |
 
@@ -135,13 +155,6 @@ I'm also strengthening Python alongside robotics and AI fundamentals.
 - Require explicit approval for consequential actions.
 - Build → test → learn → improve.
 
-## Selected GitHub work
-
-[LifeOS — software, intelligence, and systems](https://github.com/Nihal786007/LifeOS)
-
-[APEX — embedded development and robotics](https://github.com/Nihal786007/Apex)
-
-[Tokenify — clinic queue engineering and cloud security](https://github.com/Nihal786007/Tokenify-Showcase)
 
 ## Connect
 
